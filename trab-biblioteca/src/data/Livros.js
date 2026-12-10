@@ -1,8 +1,8 @@
 export const livros = [
     {
         id: 1,
-        titulo: "Mato Seihei no Slave Vol. 2",
-        autor: "takahiro",
+        titulo: "Fullmetal Alchemist Vol. 3",
+        autor: "Hiromu Arakawa",
         genero: "shonen",
         paginas: "194",
         disponivel: false
@@ -10,8 +10,8 @@ export const livros = [
 
     {
         id: 2,
-        titulo: "Saint Seiya Vol. 10",
-        autor: "Masami Kurumada",
+        titulo: "Naruto Vol. 10",
+        autor: "Masashi Kishimoto",
         genero: "shonen",
         paginas: "264",
         disponivel: true
@@ -19,8 +19,8 @@ export const livros = [
 
     {
         id: 3,
-        titulo: "Evangelion vol. 3",
-        autor: "sadampto",
+        titulo: "Ghost in the Shell Vol. 1",
+        autor: "Masamune Shirow",
         genero: "ficção científica",
         paginas: "210",
         disponivel: true
@@ -28,8 +28,8 @@ export const livros = [
 
     {
         id: 4,
-        titulo: "Jojolion vol. 1",
-        autor: "hiroriko Araki",
+        titulo: "Death Note Vol. 2",
+        autor: "Tsugumi Ohba",
         genero: "mistério",
         paginas: "150",
         disponivel: false
@@ -37,8 +37,8 @@ export const livros = [
 
     {
         id: 5,
-        titulo: "Card Captor Sakura vol. 5",
-        autor: "Clamp",
+        titulo: "One Piece Vol. 5",
+        autor: "Eiichiro Oda",
         genero: "shonen",
         paginas: "150",
         disponivel: true
@@ -46,8 +46,8 @@ export const livros = [
 
     {
         id: 6,
-        titulo: "Chobits vol. 8",
-        autor: "clamp",
+        titulo: "Another Vol. 1",
+        autor: "Yukito Ayatsuji",
         genero: "mistério",
         paginas: "180",
         disponivel: true
@@ -55,8 +55,8 @@ export const livros = [
 
     {
         id: 7,
-        titulo: "guerreiras mágicas de Rayearth vol. 2",
-        autor: "clamp",
+        titulo: "xxxHOLiC Vol. 2",
+        autor: "CLAMP",
         genero: "mistério",
         paginas: "210",
         disponivel: true
@@ -64,8 +64,8 @@ export const livros = [
 
     {
         id: 8,
-        titulo: "Dragon ball vol. 11",
-        autor: "Akira toriyama",
+        titulo: "Yu Yu Hakusho Vol. 11",
+        autor: "Yoshihiro Togashi",
         genero: "shonen",
         paginas: "180",
         disponivel: false
@@ -73,12 +73,12 @@ export const livros = [
 
     {
         id: 10,
-        titulo: "Berserk vol. 14",
-        autor: "Kentaro Miura",
+        titulo: "Vagabond Vol. 14",
+        autor: "Takehiko Inoue",
         genero: "seinen",
         paginas: "210",
         disponivel: true
     },
 ]
 
-export const generos = ["todos","shonen", "ficção científica", "horror", "mistério", "seinen"]
+export const generos = ["todos", "shonen", "ficção científica", "horror", "mistério", "seinen"]
