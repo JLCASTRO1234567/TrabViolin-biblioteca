@@ -6,14 +6,14 @@ import BookGrid from './components/BookGrid'
 import LoanPanel from './components/LoanPanel'
 import ReservationPanel from './components/ReservationForm'
 import Footer from './components/Footer'
-import { generos, livros } from './data/livros'
+import { generos, livros } from './data/Livros'
 import { eventBus } from './lib/eventBus'
 
 function App() {
+  const [emprestimos, setEmprestimos] = useState([])
   return (
     <>
-      <p>testando func
-      </p>
+      <Header emprestimo={emprestimos.length}></Header>
     </>
   )
 }
