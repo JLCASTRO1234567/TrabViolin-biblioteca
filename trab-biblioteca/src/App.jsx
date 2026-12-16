@@ -14,6 +14,9 @@ function App() {
   return (
     <>
       <Header emprestimo={emprestimos.length}></Header>
+      <main>
+        <FilterBar generos={generos} generoBuscar={buscaGenero} setBuscaGenero={setBuscaGenero}></FilterBar>
+      </main>
     </>
   )
 }
