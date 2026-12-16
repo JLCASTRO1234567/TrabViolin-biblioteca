@@ -30,9 +30,15 @@ onst [emprestimos, setEmprestimos] = useState([])
   return (
     <>
       <Header emprestimo={emprestimos.length}></Header>
-      <main>
-        <FilterBar generos={generos} generoBuscar={buscaGenero} setBuscaGenero={setBuscaGenero}></FilterBar>
-      </main>
+       <main className='bg-gray-300'>
+      <FilterBar generos={generos} generoBuscar={buscaGenero} setBuscaGenero={setBuscaGenero}></FilterBar>
+      <div className='grid grid-cols-1 md:grid-cols-[250px_1fr] items-start'>
+      <LoanPanel emprestimosFeitos={emprestimos} devolucao={devolucao}></LoanPanel>
+      <BookGrid livros={livroBuscar} emprestimosFeitos={emprestimos} funcEmprestar={emprestar}></BookGrid>
+      </div>
+      <ReservationPanel></ReservationPanel>
+      <Footer></Footer>
+     </main>
     </>
   )
 }
