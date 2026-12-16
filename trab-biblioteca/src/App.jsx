@@ -10,7 +10,7 @@ import { generos, livros } from './data/Livros'
 import { eventBus } from './lib/eventBus'
 
 function App() {
-onst [emprestimos, setEmprestimos] = useState([])
+  const [emprestimos, setEmprestimos] = useState([])
   const [buscaGenero, setBuscaGenero] = useState('todos')
   const livroBuscar = buscaGenero == 'todos' ? livros : livros.filter((L) => L.genero == buscaGenero)
 
